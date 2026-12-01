@@ -1,0 +1,17 @@
+.cabecalho{
+    background-color: #040442;
+    color: white;
+    text-align: center;
+    margin: 20px;
+    padding: 20px;
+}
+section{
+    text-align: center;
+}
+footer{
+    text-align: center;
+    color: white;
+    background-color: #040442;
+    margin: 20px;
+    padding: 20px;
+}
